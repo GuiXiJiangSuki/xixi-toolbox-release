@@ -1,19 +1,13 @@
 {
-  "version": "1.0.0-beta",
-  "notes": "新版本发布",
-  "url": "https://github.com/GuiXiJiangSuki/xixi-toolbox-release/releases/download/v1.0.0-beta/XixiToolbox-1.0.0-beta-Setup.exe",
-  "publishedAt": "2026-11-22T15:58:40.723Z",
-  "size": 99444492,
+  "version": "1.0.0",
+  "notes": "v1.0.0 正式版：新增 B站皮套联动（礼物/弹幕/SC/上舰 触发表情特效）、大航海名单改版、修复页面卡死与请求雪崩",
+  "url": "https://github.com/GuiXiJiangSuki/xixi-toolbox/releases/download/v1.0.0/XixiToolbox-1.0.0-Setup.exe",
+  "publishedAt": "2026-12-04T15:30:00.000Z",
+  "size": 80816914,
   "downloads": [
     {
-      "name": "蓝奏云",
-      "url": "https://guixijiang.lanzouv.com/iDwxl4h16u1a",
-      "pwd": "xixi",
-      "hint": "国内直连，速度快"
-    },
-    {
       "name": "GitHub",
-      "url": "https://github.com/GuiXiJiangSuki/xixi-toolbox-release/releases/download/v1.0.0-beta/XixiToolbox-1.0.0-beta-Setup.exe",
+      "url": "https://github.com/GuiXiJiangSuki/xixi-toolbox/releases/download/v1.0.0/XixiToolbox-1.0.0-Setup.exe",
       "pwd": "",
       "hint": "需要海外网络或代理"
     }
