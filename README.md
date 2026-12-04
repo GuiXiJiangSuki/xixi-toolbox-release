@@ -2,7 +2,7 @@
 
 **一体化直播助手** —— VTS 皮套联动 / CS2 数据 / B站砸礼物 / B站直播姬 / 三角洲，全部跑在一个端口上。
 
-> 🧪 当前版本 **v1.0.0-beta**（测试版）
+> ✅ 当前版本 **v1.0.0**（正式版）
 
 ---
 
@@ -32,7 +32,7 @@
 从 **[Releases](https://github.com/GuiXiJiangSuki/xixi-toolbox-release/releases/latest)** 下载：
 
 ```
-XixiToolbox-1.0.0-beta-Setup.exe     （约 95 MB）
+XixiToolbox-1.0.0-Setup.exe     （约 77 MB）
 ```
 
 双击安装，桌面会出现「汐汐工具箱」快捷方式。
@@ -69,11 +69,11 @@ docker run -d \
 从 Releases 下载：
 
 ```
-xixi-toolbox-desktop-1.0.0-beta-linux-x64.tar.gz    （约 100 MB）
+XixiToolbox-1.0.0-amd64.deb    （约 100 MB）
 ```
 
 ```bash
-tar xzf xixi-toolbox-desktop-1.0.0-beta-linux-x64.tar.gz
+tar xzf XixiToolbox-1.0.0-amd64.deb
 cd xixi-toolbox
 ./start.sh
 ```
@@ -83,11 +83,11 @@ cd xixi-toolbox
 ### Linux 服务端版（不用 Docker）
 
 ```
-xixi-toolbox-server-1.0.0-beta-linux-x64.tar.gz    （仅 7.5 MB）
+XixiToolbox-1.0.0-linux-x86_64.AppImage    （仅 7.5 MB）
 ```
 
 ```bash
-tar xzf xixi-toolbox-server-1.0.0-beta-linux-x64.tar.gz
+tar xzf XixiToolbox-1.0.0-linux-x86_64.AppImage
 cd xixi-toolbox
 chmod +x start.sh
 XIXI_PUBLIC_HOST=192.168.1.100 ./start.sh
