@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
-  "notes": "v1.0.0 正式版：新增 B站皮套联动（礼物/弹幕/SC/上舰 触发表情特效）、大航海名单改版、修复页面卡死与请求雪崩",
+  "notes": "v1.0.0 正式版（重新发布）：三角洲/砸礼物/CS2 界面大改、工作台搜索与时长修复",
   "url": "https://github.com/GuiXiJiangSuki/xixi-toolbox/releases/download/v1.0.0/XixiToolbox-1.0.0-Setup.exe",
-  "publishedAt": "2026-12-04T15:30:00.000Z",
-  "size": 80816914,
-  "sha256": "b128f46cd38735d7ffe107a291a949688a273d0872303c78d29b54a1e5736362",
+  "publishedAt": "2026-12-06T02:30:00.000Z",
+  "size": 80827983,
+  "sha256": "57478cbc17ae3f8774d0b9979ddedf912702d1d1a85f31b5c0595bcee3996807",
   "downloads": [
     {
       "name": "蓝奏云",
-      "url": "https://guixijiang.lanzouv.com/inwHF4ihz47g",
+      "url": "https://guixijiang.lanzouv.com/io3QE4iniwja",
       "pwd": "xixi",
       "hint": "国内直连，速度快"
     },
