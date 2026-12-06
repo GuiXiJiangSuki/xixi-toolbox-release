@@ -69,11 +69,11 @@ docker run -d \
 从 Releases 下载：
 
 ```
-XixiToolbox-1.0.0-amd64.deb    （约 100 MB）
+XixiToolbox-1.0.0-amd64.deb    （约 70 MB）
 ```
 
 ```bash
-tar xzf XixiToolbox-1.0.0-amd64.deb
+sudo dpkg -i XixiToolbox-1.0.0-amd64.deb
 cd xixi-toolbox
 ./start.sh
 ```
@@ -83,11 +83,12 @@ cd xixi-toolbox
 ### Linux 服务端版（不用 Docker）
 
 ```
-XixiToolbox-1.0.0-linux-x86_64.AppImage    （仅 7.5 MB）
+XixiToolbox-1.0.0-linux-x86_64.AppImage    （约 80 MB）
 ```
 
 ```bash
-tar xzf XixiToolbox-1.0.0-linux-x86_64.AppImage
+chmod +x XixiToolbox-1.0.0-linux-x86_64.AppImage
+./XixiToolbox-1.0.0-linux-x86_64.AppImage
 cd xixi-toolbox
 chmod +x start.sh
 XIXI_PUBLIC_HOST=192.168.1.100 ./start.sh
