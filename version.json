@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
-  "notes": "v1.0.0 正式版（重新发布）：新增 Android APK、手机端 UI 优化、侧边栏品牌图标",
+  "notes": "v1.0.0 正式版：手机端 UI 优化、侧边栏品牌图标、三角洲/CS2/砸礼物/工作台多项修复",
   "url": "https://github.com/GuiXiJiangSuki/xixi-toolbox/releases/download/v1.0.0/XixiToolbox-1.0.0-Setup.exe",
-  "publishedAt": "2026-12-06T05:10:00.000Z",
+  "publishedAt": "2026-12-06T12:10:00.000Z",
   "size": 80852762,
-  "sha256": "fb61e4f593f77746647124e4dfafa636a3182688c6051c29dbb398106dbddc32",
+  "sha256": "3979db80dfef9cc6bd72a9d1a8ef75c4009a2796775a89d557a28acddd5b4c1f",
   "downloads": [
     {
       "name": "蓝奏云",
-      "url": "https://guixijiang.lanzouv.com/ibVol4io2xxa",
+      "url": "https://guixijiang.lanzouv.com/iT5fa4ipqrsj",
       "pwd": "xixi",
       "hint": "国内直连，速度快"
     },
@@ -17,12 +17,6 @@
       "url": "https://github.com/GuiXiJiangSuki/xixi-toolbox/releases/download/v1.0.0/XixiToolbox-1.0.0-Setup.exe",
       "pwd": "",
       "hint": "需要海外网络或代理"
-    },
-    {
-      "name": "Android APK",
-      "url": "https://github.com/GuiXiJiangSuki/xixi-toolbox/releases/download/v1.0.0/app-release-unsigned.apk",
-      "pwd": "",
-      "hint": "安卓手机用，打开后填 NAS 地址（如 http://192.168.1.135:8800）"
     }
   ]
 }
