@@ -29,7 +29,7 @@
 
 ### Windows（推荐普通用户）
 
-从 **[Releases](https://github.com/GuiXiJiangSuki/xixi-toolbox/releases/latest)** 下载：
+从 **[Releases](https://github.com/GuiXiJiangSuki/xixi-toolbox-release/releases/latest)** 下载：
 
 ```
 XixiToolbox-1.0.1-Setup.exe     （约 77 MB）
