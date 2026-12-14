@@ -1,0 +1,14 @@
+备份时间: 2026/12/14 12:07:43
+项目路径: /vol2/@appshare/fn-deepseek-harness/work/xixi-toolbox
+备注: 更新公告v1.0.1前
+文件数: 3
+压缩包: src.tar.gz (0.01 MB)
+
+── Git ──
+HEAD: 7411788 release: v1.0.1
+?? .backup/
+
+── 文件清单 ──
+README.md
+version.json
+公告通知.md
